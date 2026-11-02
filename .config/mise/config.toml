@@ -1,5 +1,6 @@
 [bootstrap.packages]
 "brew:bat" = "latest"
+"brew:ca-certificates" = "latest"
 "brew:eza" = "latest"
 "brew:fd" = "latest"
 "brew:fzf" = "latest"
@@ -8,13 +9,14 @@
 "brew:git" = "latest"
 "brew:jq" = "latest"
 "brew:mise" = "latest"
+"brew:openssl@3" = "latest"
+"brew:openssl@4" = "latest"
 "brew:ripgrep" = "latest"
 "brew:starship" = "latest"
 "brew:zoxide" = "latest"
 
 [dotfiles]
 "~/.zshenv" = { mode = "symlink" }
-"~/.codex" = { mode = "symlink-each" }
 "~/.config/gh" = { mode = "symlink" }
 "~/.config/git" = { mode = "symlink" }
 "~/.config/mise" = { mode = "symlink" }
