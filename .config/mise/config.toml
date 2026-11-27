@@ -48,6 +48,6 @@ tap_to_click = false
 three_finger_drag = false
 
 [tools]
-node = "24"
-python = "3.14"
+node = "26"
+python = "3.15"
 ruby = "4"
